@@ -30,7 +30,11 @@ Pool rides receive a 20% sharing discount. If the trip is during peak hours, a 1
 
 ## Compile and Run
 
-Open a terminal in the project folder.
+### Windows (MinGW / GCC)
+
+Compile:
+```bash
+g++ -std=c++11 -Wall -Wextra -pedantic src/main.cpp -o cab_fare_estimator.exe
 
 ### Windows (MinGW / GCC)
 
@@ -91,4 +95,8 @@ Cab-Ride-Fare-Estimator/
 
 ## Author
 
-Add your name here.
+## Author
+
+Abhinav Gupta
+
+B.Tech - Cyber Security
